@@ -1,0 +1,16 @@
+{
+  "version": "1",
+  "kind": "visman",
+  "id": "pacman-scene",
+  "name": "Pacman Scene",
+  "description": "Standalone Pacman scene package for the VisMan marketplace migration batch.",
+  "entry": "scene.yaml",
+  "tags": [
+    "pacman",
+    "game",
+    "scene"
+  ],
+  "sources": [
+    "scene.yaml"
+  ]
+}
